@@ -1,0 +1,8 @@
+#!/bin/bash
+
+#sbatch scripts/plauco/communication/train_simple_communication.x
+#sbatch scripts/plauco/communication/train_complex_communication.x
+#sbatch scripts/plauco/communication/train_complete_communication.x
+sbatch scripts/plauco/communication/train_simple_communication_normal_reward.x
+sbatch scripts/plauco/communication/train_complex_communication_normal_reward.x
+sbatch scripts/plauco/communication/train_complete_communication_normal_reward.x

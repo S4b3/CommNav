@@ -1,0 +1,31 @@
+# @package _global_
+defaults:
+  - train_ddppo_ORCA_reid
+  - _self_
+
+habitat_baselines:
+  total_num_steps: 2.0e8
+  load_resume_state_config: False
+  evaluate: False
+  writer_type: tb
+  eval:
+    video_option: []
+
+habitat:
+  task:
+    measurements:
+      social_nav_reward:
+        explore_reward: 1.0
+  simulator:
+    kinematic_mode: True
+    ac_freq_ratio: 4
+    ctrl_freq: 120
+    agents:
+      agent_0:
+        joint_start_noise: 0.0
+      agent_1:
+        articulated_agent_urdf: data/hab3_bench_assets/humanoids/humanoid_data/female_0/female_0.urdf
+        motion_data_path: data/hab3_bench_assets/humanoids/humanoid_data/female_0/female_0_motion_data_smplx.pkl
+      agent_2:
+        articulated_agent_urdf: data/hab3_bench_assets/humanoids/humanoid_data/male_0/male_0.urdf
+        motion_data_path: data/hab3_bench_assets/humanoids/humanoid_data/male_0/male_0_motion_data_smplx.pkl

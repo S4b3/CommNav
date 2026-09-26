@@ -1,0 +1,9 @@
+# Isolated CPU verification environment, tested with Python 3.10.
+# This is not a complete Habitat-Sim environment lockfile.
+torch==2.6.0
+transformers==4.46.3
+numpy==1.26.4
+pytest==8.4.2
+omegaconf==2.3.0
+hydra-core==1.3.2
+gym==0.23.0

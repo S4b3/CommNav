@@ -1,0 +1,8 @@
+# Dependencies for the CommNav-specific data, checkpoint, and text workflows.
+numpy
+openai>=1.0
+pandas
+scikit-learn
+torch>=2.0
+transformers>=4.40
+tqdm
